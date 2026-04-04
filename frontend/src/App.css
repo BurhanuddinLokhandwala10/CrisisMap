@@ -1,4 +1,4 @@
-.counter {
+/* .counter {
   font-size: 16px;
   padding: 5px 10px;
   border-radius: 5px;
@@ -181,4 +181,27 @@
     right: 0;
     border-right-color: var(--border);
   }
+} */
+
+/* FILE: src/App.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  overflow: hidden;  /* Prevent scrollbars — map fills the viewport */
+}
+
+/* Makes the alert banner pulse in and out */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.65; }
+}
+
+/* Leaflet fix: make map fill its container properly */
+.leaflet-container {
+  height: 100% !important;
 }
